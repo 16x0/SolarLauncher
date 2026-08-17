@@ -1,0 +1,2 @@
+# SolarLauncher
+Classic minecraft launcher
